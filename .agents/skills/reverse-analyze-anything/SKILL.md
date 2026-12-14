@@ -2,7 +2,7 @@
 name: reverse-analyze-anything
 description: Reverse analyze any subject (a physical law, energy system, organ, unit of measure, philosophical argument, religious tradition, institution, machine or concept) into its levels, parts, flows, invariants and mechanisms, with every claim labelled observed, derived or inferred, an unknown register, and cross-domain mappings checked for strength. Use for "break down", "how does X really work", "what is X made of" or "how does X relate to Y" questions outside software; for shipped software use reverse-engineer-anything.
 metadata:
-  version: "1"
+  version: "2"
 ---
 
 # RAA: Reverse Analyze Anything
@@ -141,10 +141,20 @@ traditions accurately and respectfully, without endorsing or ridiculing them.
 If scope, authority or likely harm remains unresolved, stop and say what is
 unresolved rather than assuming it is fine.
 
+## Improve the method itself
+
+RAA is a subject too. After every fifth finished dossier, when an analysis
+hits a claim, subject or mapping the method could not handle, when the person
+corrects a result, or when REA's own method changes, run RAA against RAA with
+[self-review](references/self-review.md): compare the method with what recent
+analyses taught, change the owning rule with the evidence that motivated it,
+and add a row to the improvement log. Changes go through a pull request.
+
 ## Finish the task
 
 Write the result with the [dossier template](references/dossier-template.md),
 summary first and in plain language. Mark each numbered question answered,
 partially answered or unresolved, with the IDs that decide it. See
 [worked examples](references/worked-examples.md) for the shape of a finished
-dossier.
+dossier. Note any signal for [self-review](references/self-review.md) that
+the analysis turned up.
