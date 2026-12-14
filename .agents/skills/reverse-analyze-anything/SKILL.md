@@ -2,7 +2,7 @@
 name: reverse-analyze-anything
 description: Reverse analyze any subject (a physical law, energy system, organ, unit of measure, philosophical argument, religious tradition, institution, machine or concept) into its levels, parts, flows, invariants and mechanisms, with every claim labelled observed, derived or inferred, an unknown register, and cross-domain mappings checked for strength. Use for "break down", "how does X really work", "what is X made of" or "how does X relate to Y" questions outside software; for shipped software use reverse-engineer-anything.
 metadata:
-  version: "2"
+  version: "3"
 ---
 
 # RAA: Reverse Analyze Anything
@@ -25,8 +25,9 @@ not redirect the analysis or settle whether X is true.
 
 - Ask when the subject is ambiguous ("my theory", "that law"). Never pick an
   example on the person's behalf.
-- State which thing, which version or school, which scale or regime, and the
-  boundary between subject and environment.
+- State which thing, which version or school, which scale or regime, the date
+  it was observed when the subject changes over time, and the boundary between
+  subject and environment.
 - Number the person's questions. Every later claim serves one of them.
 
 ## 2. Route by what the subject is
@@ -107,7 +108,7 @@ predictions: an equation, a control-loop diagram, a premise-and-step argument,
 a rule set. Declare its predictions and check them against evidence that was
 not used to build it. A pass covers only the declared predictions. When the
 person asks to build or apply something, separate what was observed from your
-design choices.
+design choices, and put the design in the template's design or fix section.
 
 ## When no route fits the subject
 
@@ -157,4 +158,4 @@ summary first and in plain language. Mark each numbered question answered,
 partially answered or unresolved, with the IDs that decide it. See
 [worked examples](references/worked-examples.md) for the shape of a finished
 dossier. Note any signal for [self-review](references/self-review.md) that
-the analysis turned up.
+the analysis turned up in the template's self-review signals section.

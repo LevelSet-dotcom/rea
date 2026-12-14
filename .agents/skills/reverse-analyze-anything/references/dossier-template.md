@@ -14,7 +14,8 @@ Evidence, Mapping or Unknown IDs it rests on, and the weakest label among them.
 
 ## Subject identity
 
-- Subject: which thing, which version or school, which scale or regime.
+- Subject: which thing, which version or school, which scale or regime, and
+  the date observed when the subject changes over time.
 - Question(s): numbered, as the person asked them.
 - Boundary: what is in scope and what is environment.
 - Routes and lenses taken: see subject-routes.md.
@@ -54,8 +55,20 @@ The rebuilt model in the smallest form that makes predictions (an equation, a
 diagram, a rule set), the declared predictions, and which were checked against
 what. A pass covers only the declared predictions.
 
+## Design or fix
+
+Only when the person asked to build, change or apply something. The design
+choices, each marked as a choice rather than evidence, with the Evidence or
+Unknown IDs that motivated it, and what is not yet tested.
+
 ## Question accounting
 
 Each numbered question: answered, partially answered or unresolved, with the
 IDs that decide it.
+
+## Self-review signals
+
+Where the method strained: a claim with no fitting label or authority, a
+subject no route owned, a mapping that could not be graded, a correction from
+the person. One line each, or "none".
 ```

@@ -42,15 +42,15 @@ Generalized from REA's `authority` enum. The first five map one to one; the
 last two are added because many subjects outside software rest on them
 ([self-analysis](rea-self-analysis.md) U2).
 
-| RAA authority           | REA origin             | Examples                                                                                                                                         |
-| ----------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `primary-object`        | `shipped-artifact`     | The thing itself: specimen, instrument reading of the actual system, the original text or artifact.                                              |
-| `controlled-experiment` | `controlled-replay`    | A reproducible intervention with controls: lab experiment, clinical trial, repeatable demonstration.                                             |
-| `reference-record`      | `historical-reference` | Prior literature, archives, earlier versions, standards, textbooks, historical chronicles.                                                       |
-| `external-testimony`    | `external-service`     | An expert, institution or tradition's own account of itself, reported second hand.                                                               |
-| `analyst-inference`     | `analyst-inference`    | Your own interpretation.                                                                                                                         |
-| `formal-system`         | (new)                  | Definitions, axioms and proofs within a stated formal system. True relative to that system.                                                      |
-| `first-person-report`   | (new)                  | Reports of experience: meditation, prayer, perception, pain, mystical states. Observed as reports; what they are reports of is a separate claim. |
+| RAA authority           | REA origin             | Examples                                                                                                                                                                       |
+| ----------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `primary-object`        | `shipped-artifact`     | The thing itself: specimen, instrument reading of the actual system, the original text or artifact.                                                                            |
+| `controlled-experiment` | `controlled-replay`    | A reproducible intervention with controls: lab experiment, clinical trial, repeatable demonstration.                                                                           |
+| `reference-record`      | `historical-reference` | Prior literature, archives, earlier versions, standards, textbooks, historical chronicles.                                                                                     |
+| `external-testimony`    | `external-service`     | An expert, institution, vendor, litigant or tradition's own account of itself, reported second hand. A party's claim about its own product or case is untested until observed. |
+| `analyst-inference`     | `analyst-inference`    | Your own interpretation.                                                                                                                                                       |
+| `formal-system`         | (new)                  | Definitions, axioms and proofs within a stated formal system. True relative to that system.                                                                                    |
+| `first-person-report`   | (new)                  | Reports of experience: meditation, prayer, perception, pain, mystical states. Observed as reports; what they are reports of is a separate claim.                               |
 
 Label and authority are separate axes. "Observed" testimony and an "inferred"
 reading of a primary object are both possible. Report both.
