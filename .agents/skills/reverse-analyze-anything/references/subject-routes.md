@@ -13,9 +13,18 @@ and the **traps** that most often produce wrong claims.
 
 ## Software, binaries, apps and websites
 
-Hand off to REA (`reverse-engineer-anything`). It owns these subjects. RAA can
-still frame the question, map the result onto other domains, and hold the
-unknown register.
+Hand off shipped artifacts to REA (`reverse-engineer-anything`). It owns them.
+RAA can still frame the question, map the result onto other domains, and hold
+the unknown register. Two cases do not fit that handoff:
+
+- **Source the person owns.** When the code and docs can be read directly,
+  read them as `primary-object` and use RAA's evidence rules; there is nothing
+  to reverse-engineer. Where a model does the work, the decisive evidence is
+  the input it was actually given compared with what it returned.
+- **Hosted services.** Only the client is shipped. Observe the client and the
+  service's contract (inputs, outputs, terms, limits). What the server does is
+  `external-testimony` until a probe within the person's authority tests it;
+  otherwise it stays in the unknown register.
 
 ## Physical systems and laws (physics, energy, mechanics, chemistry)
 

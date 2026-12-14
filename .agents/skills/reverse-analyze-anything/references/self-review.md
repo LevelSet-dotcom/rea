@@ -56,15 +56,32 @@ normal method with these questions:
 
 Newest first. Each row cites what it was learned from.
 
-| Version | Date       | Learned from                                                    | Change                                                                       |
-| ------- | ---------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| 2       | 2026-12-14 | Person's request: the method must learn from its own use        | Added this self-review practice and log.                                     |
-| 1       | 2026-12-14 | [REA run against REA](rea-self-analysis.md), findings F1 to F17 | First version: REA's software-independent method generalized to any subject. |
+| Version | Date       | Learned from                                                                                                                                                          | Change                                                                                                                                                                                                       |
+| ------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 3       | 2026-12-14 | Dossiers: [Suno and music](https://github.com/levelset-dotcom/rea/pull/2) (S1, S2, S3), Romy Gray music system, Romy lyric writer, hybrid cartoon band (strains 1, 6) | Software route split for owned source and hosted services; subject identity carries a date; `external-testimony` names vendors and litigants; template gains design-or-fix and self-review-signals sections. |
+| 2       | 2026-12-14 | Person's request: the method must learn from its own use                                                                                                              | Added this self-review practice and log.                                                                                                                                                                     |
+| 1       | 2026-12-14 | [REA run against REA](rea-self-analysis.md), findings F1 to F17                                                                                                       | First version: REA's software-independent method generalized to any subject.                                                                                                                                 |
 
 ## Open items to watch
 
 - U2 from the self-analysis: are seven authority classes the right set?
 - U3 from the self-analysis: is "how a concept performs when applied" a fair
   analog of runtime observation?
-- RAA has not yet been used on a real subject; the first five dossiers are the
-  first real evidence about the method.
+- Four dossiers so far; the fifth triggers the next review. One is in the
+  repo's `dossiers/raa/` and three in the project's shared `dossiers/` folder.
+  Where dossiers should live is not settled (Suno S5); a review has to look in
+  both places.
+- Route gaps seen once each, waiting for a second case: creative works and
+  markets (hybrid band), human-in-the-loop production systems (Romy system), a
+  persona as a configuration input (Romy system), rights and licences as a
+  constraint (hybrid band), the person's own tools as instruments (hybrid
+  band).
+- Taste: three dossiers (Suno S6, Romy system U7, lyric writer U1) left "does
+  it sound good" to the person's ear. No error came from it, so no label yet.
+- Superseded claims: a source that changed its story (Suno S4) and a "not
+  found" left standing after its unknown was settled (hybrid band, subject
+  identity vs U3). Different causes; watch for a second of either.
+- Cost: multi-subject dossiers run long (Suno S7). Consider one dossier per
+  subject if it recurs.
+- Weight within `external-testimony`: a pleading's admission against interest
+  vs marketing (Suno S2). Still part of U2.
