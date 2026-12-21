@@ -56,32 +56,35 @@ normal method with these questions:
 
 Newest first. Each row cites what it was learned from.
 
-| Version | Date       | Learned from                                                                                                                                                          | Change                                                                                                                                                                                                       |
-| ------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 3       | 2026-12-14 | Dossiers: [Suno and music](https://github.com/levelset-dotcom/rea/pull/2) (S1, S2, S3), Romy Gray music system, Romy lyric writer, hybrid cartoon band (strains 1, 6) | Software route split for owned source and hosted services; subject identity carries a date; `external-testimony` names vendors and litigants; template gains design-or-fix and self-review-signals sections. |
-| 2       | 2026-12-14 | Person's request: the method must learn from its own use                                                                                                              | Added this self-review practice and log.                                                                                                                                                                     |
-| 1       | 2026-12-14 | [REA run against REA](rea-self-analysis.md), findings F1 to F17                                                                                                       | First version: REA's software-independent method generalized to any subject.                                                                                                                                 |
+| Version | Date       | Learned from                                                                                                                                                                        | Change                                                                                                                                                                                                       |
+| ------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 4       | 2026-12-21 | Dossiers in the project's shared files: Amazon KDP marketing and sales (its self-review signal), story payoff, winners, cartoon studio pipeline gaps; Suno S2 and S5 from version 3 | `external-testimony` asks to note when the source earns from its claim; the template opens with an "RAA dossier, <date>" line so reviews can find dossiers in any folder.                                    |
+| 3       | 2026-12-14 | Dossiers: [Suno and music](https://github.com/levelset-dotcom/rea/pull/2) (S1, S2, S3), Romy Gray music system, Romy lyric writer, hybrid cartoon band (strains 1, 6)               | Software route split for owned source and hosted services; subject identity carries a date; `external-testimony` names vendors and litigants; template gains design-or-fix and self-review-signals sections. |
+| 2       | 2026-12-14 | Person's request: the method must learn from its own use                                                                                                                            | Added this self-review practice and log.                                                                                                                                                                     |
+| 1       | 2026-12-14 | [REA run against REA](rea-self-analysis.md), findings F1 to F17                                                                                                                     | First version: REA's software-independent method generalized to any subject.                                                                                                                                 |
 
 ## Open items to watch
 
 - U2 from the self-analysis: are seven authority classes the right set?
 - U3 from the self-analysis: is "how a concept performs when applied" a fair
   analog of runtime observation?
-- Four dossiers so far; the fifth triggers the next review. One is in the
-  repo's `dossiers/raa/` and three in the project's shared `dossiers/` folder.
-  Where dossiers should live is not settled (Suno S5); a review has to look in
-  both places.
-- Route gaps seen once each, waiting for a second case: creative works and
-  markets (hybrid band), human-in-the-loop production systems (Romy system), a
-  persona as a configuration input (Romy system), rights and licences as a
-  constraint (hybrid band), the person's own tools as instruments (hybrid
-  band).
+- Eight dossiers so far. Where they should live is still not settled (Suno
+  S5): by 2026-12-21 they sat in the repo's `dossiers/raa/` and in three
+  shared folders (`dossiers/`, `story-payoff/`, `engine-merge/`), one copied
+  from a live doc and titled "REA dossier". Version 4 makes them findable;
+  choosing one home is the person's call.
+- Route gaps seen once each, waiting for a second case: human-in-the-loop
+  production systems (Romy system), a persona as a configuration input (Romy
+  system), rights and licences as a constraint (hybrid band), the person's own
+  tools as instruments (hybrid band).
+- Check the person's premise against the data before analysing why it holds
+  (story payoff: "successful so far" was false for one of two channels). One
+  case; the unknown register handled it.
 - Taste: three dossiers (Suno S6, Romy system U7, lyric writer U1) left "does
   it sound good" to the person's ear. No error came from it, so no label yet.
 - Superseded claims: a source that changed its story (Suno S4) and a "not
   found" left standing after its unknown was settled (hybrid band, subject
   identity vs U3). Different causes; watch for a second of either.
-- Cost: multi-subject dossiers run long (Suno S7). Consider one dossier per
-  subject if it recurs.
-- Weight within `external-testimony`: a pleading's admission against interest
-  vs marketing (Suno S2). Still part of U2.
+- Cost: multi-subject dossiers run long (Suno S7). The KDP (30 KB) and
+  studio pipeline (26 KB) dossiers were long too, but each answered numbered
+  questions the person asked, so no rule yet.
