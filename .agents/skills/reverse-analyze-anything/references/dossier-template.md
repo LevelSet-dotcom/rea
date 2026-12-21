@@ -7,6 +7,9 @@ sections as one line saying why they are empty.
 ```markdown
 # <Subject>: <question>
 
+RAA dossier, <date written>. (This line lets a self-review find the dossier
+wherever it is saved.)
+
 ## Answer
 
 Two to five sentences in plain language. Every sentence ends with the

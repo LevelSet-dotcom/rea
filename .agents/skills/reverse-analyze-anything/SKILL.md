@@ -2,7 +2,7 @@
 name: reverse-analyze-anything
 description: Reverse analyze any subject (a physical law, energy system, organ, unit of measure, philosophical argument, religious tradition, institution, machine or concept) into its levels, parts, flows, invariants and mechanisms, with every claim labelled observed, derived or inferred, an unknown register, and cross-domain mappings checked for strength. Use for "break down", "how does X really work", "what is X made of" or "how does X relate to Y" questions outside software; for shipped software use reverse-engineer-anything.
 metadata:
-  version: "3"
+  version: "4"
 ---
 
 # RAA: Reverse Analyze Anything
